@@ -1,0 +1,9 @@
+{
+  "apiKey": "your_clockify_api_key_here",
+  "workspaceId": "",
+  "baseUrl": "https://api.clockify.me/api/v1",
+  "workingHours": {
+    "start": 9,
+    "end": 17
+  }
+}
